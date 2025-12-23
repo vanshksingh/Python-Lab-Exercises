@@ -6,3 +6,13 @@ def is_prime(n: int) -> bool:
         if n % d == 0:
             return False
     return True
+
+
+def fibonacci(count: int) -> list[int]:
+    """Return first `count` Fibonacci numbers."""
+    if count <= 0:
+        return []
+    seq = [0, 1]
+    while len(seq) < count:
+        seq.append(seq[-1] + seq[-2])
+    return seq[:count]
